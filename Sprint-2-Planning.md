@@ -13,16 +13,10 @@ Divide tasks for the backlog according to our ranking (M,S,C,W) then according t
 
 Prepare Sprint Backlog:
 
-*7 hrs: 	Finish Login- Ally  
-
-*8 hrs: 	Finish Registration- Ally  
-
-*12 hrs: Finish Lists and Tasks- Ryan and Ethan  
-
-*15 hrs:	Modify/Delete- Ethan  
-
-*15 hrs: Deadline- Reham  
-
-*7 hrs:	Visual Feedback- Ryan  
-
+7 hrs: 	Finish Login- Ally  
+8 hrs: 	Finish Registration- Ally  
+12 hrs: Finish Lists and Tasks- Ryan and Ethan  
+15 hrs:	Modify/Delete- Ethan  
+15 hrs: Deadline- Reham  
+7 hrs:	Visual Feedback- Ryan  
 Total = 64 hrs
